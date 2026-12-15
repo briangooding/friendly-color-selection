@@ -1,6 +1,6 @@
 # Friendly Color Selection
 
-Take a picture, tap a color, get its hex code and matching palettes.
+Pick a color from a photo and get its hex code and matching palettes
 
 ## Live
 https://briangooding.github.io/friendly-color-selection/
